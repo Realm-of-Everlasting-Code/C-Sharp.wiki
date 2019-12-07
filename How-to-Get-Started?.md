@@ -1,4 +1,4 @@
-# New ideas and suggestions
+# New Ideas and Suggestions
 We have a few sources for discussion and managing work:
 - [Gist](invalidqqwdddd.com)
 - [Discord- C# only](discord)
@@ -8,7 +8,7 @@ We have a few sources for discussion and managing work:
 # Changes and Flow
 We use Kanban Board and Gitflow to manage our work.
 
-## New issue
+## New Issue
 New issue needs to have a problem name as a title and problem description in the issue. More about issue template can be found [here](ink).
 
 ## Gitflow
@@ -19,7 +19,7 @@ For introducing a new chachange that you would like to be merged to master branc
 - docs/[Name]- documentation improvements for repository or existing problems
 [More about gitflow](liml)
 
-## Pull requests
+## Pull Requests
 After you created a new branch, implemented the problem and solution, create a new pull request. PR should be named after your branch name after / and with normal english. For example: branch "/problem/TooManyIfStatements" should have PR name "Too many if staments". In description write the problem description from the issue card. PR needs 3 approvals to be completed.   
 [How to create a new PR](link)
 
@@ -65,7 +65,7 @@ We should not introduce unnecessary dependencies in code unless it's absolutely 
 ## Desktop
 - WPF with MVVM
 - No WinForms
-## Project layout
+## Project Layout
 - Solution name is 
 Every project have the following sructure structure:
 - Project by category Rec.[Scope].[ProjectName]
