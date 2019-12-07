@@ -1,4 +1,5 @@
-# How to Work With This Project? ## New ideas and suggestions
+# How to Work With This Project?       
+## New ideas and suggestions
 We have a few sources for discussion and managing work:
 - (Gist)[invalidqqwdddd.com]
 - [Discord- C# only](discord)
